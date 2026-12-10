@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.IRRemoteLab" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/night_primary</item>
+        <item name="colorOnPrimary">#002F65</item>
+        <item name="colorPrimaryContainer">@color/night_primary_container</item>
+        <item name="colorOnPrimaryContainer">#D7E3FF</item>
+        <item name="colorSecondary">@color/night_secondary</item>
+        <item name="colorOnSecondary">#003731</item>
+        <item name="colorSecondaryContainer">@color/night_secondary_container</item>
+        <item name="colorOnSecondaryContainer">#B2F2E8</item>
+        <item name="colorTertiary">#C9BFFF</item>
+        <item name="colorError">#FFB4AB</item>
+        <item name="android:colorBackground">@color/night_background</item>
+        <item name="colorSurface">@color/night_surface</item>
+        <item name="colorOnSurface">@color/night_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/night_on_surface_variant</item>
+        <item name="colorOutline">@color/night_outline</item>
+        <item name="android:statusBarColor">@color/night_background</item>
+        <item name="android:navigationBarColor">@color/night_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="materialButtonStyle">@style/Widget.IRRemoteLab.Button</item>
+    </style>
+
+    <style name="Theme.IRRemoteLab.Toolbar" parent="Theme.IRRemoteLab">
+        <item name="android:statusBarColor">@color/night_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
